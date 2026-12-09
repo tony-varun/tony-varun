@@ -1,29 +1,33 @@
 Hi, I'm Tony Varun 👋
 
-Java Backend Developer
+Java Backend Developer | Spring Boot | Microservices
 
-Backend Software Engineer with 4+ years of experience in Java and Spring Boot.
+Backend Software Engineer with 4+ years of experience in developing enterprise-level backend applications.
 
-- 💻 Java 17 | Spring Boot | Spring MVC
-- 🗄️ PostgreSQL | Oracle | SQL
-- 🔐 Spring Security | REST APIs
-- ⚙️ Microservices | Kafka
-- 🛠️ Git | Maven | JUnit
-- 🚀 Interested in backend architecture, performance optimization and scalable applications.
+💻 Technical Skills
 
-Currently building projects and exploring new technologies.
+- Languages: Java, Python, SQL
+- Backend: Java 17, Spring Boot, Spring MVC, Spring Security
+- ORM: Hibernate, JPA, JdbcTemplate
+- Databases: PostgreSQL, Oracle, SQL Server
+- Architecture: Microservices, REST APIs
+- Tools: Eclipse, Maven, Git, GitHub
+- Messaging: Apache Kafka
+- Testing: JUnit
 
-<!--
-**tony-varun/tony-varun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Featured Projects
 
-Here are some ideas to get you started:
+- Employee Management System – Coming Soon
+- Banking & Loan Management System – Coming Soon
+- Authentication Service – Coming Soon
+- Microservices Application – Coming Soon
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 Currently Working On
+
+- Improving backend development skills.
+- Building scalable REST APIs.
+- Exploring Microservices and distributed systems.
+
+📫 Connect With Me
+
+- GitHub: https://github.com/tony-varun
